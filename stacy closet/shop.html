@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stercy Closet Shop</title>
+  <link rel="stylesheet" href="shop.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="header-container">
+      <div class="logo">STERCY CLOSET</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="cart.html">Cart</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="shop-hero">
+    <h1>Explore Our Collections</h1>
+    <p>Find the latest styles for everyone in one place.</p>
+  </section>
+
+  <div></div>
+  <section class="shop-category">
+    <div class="category-buttons">
+      <button class="category-btn active" onclick="showCategory('men', this)">Men's Wear</button>
+      <button class="category-btn" onclick="showCategory('women', this)">Women's Wear</button>
+       <button class="category-btn" onclick="showCategory('unisex', this)">Unisex's Wear</button>
+      <button class="category-btn" onclick="showCategory('accessories', this)">Accessories</button>
+    </div>
+
+    <div class="categories">
+      <div id="men" class="category-content">
+        <h2>Men's Collection</h2>
+        <div class="product-grid">
+          <!-- Repeat this product card as needed -->
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/mDWRL2YY/IMG-20250612-WA0109.jpg" data-price="₦16,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/mDWRL2YY/IMG-20250612-WA0109.jpg" class="thumb active" data-price="₦16,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/hGdcR7d4/IMG-20250612-WA0108.jpg" class="thumb" data-price="₦16,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/rwbMH9zY/IMG-20250612-WA0107.jpg" class="thumb" data-price="₦16,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Shirt</h3>
+  <p class="price">16,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/J4rrHn9K/IMG-20250612-WA0104.jpg" data-price="₦16,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/J4rrHn9K/IMG-20250612-WA0104.jpg" class="thumb active" data-price="₦16,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/9XtXfTNr/IMG-20250612-WA0103.jpg" class="thumb" data-price="₦16,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Zip Shirt</h3>
+  <p class="price">16,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/Wb52GVVV/IMG-20250612-WA0105.jpg" data-price="₦18,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/Wb52GVVV/IMG-20250612-WA0105.jpg" class="thumb active" data-price="₦18,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/W1tsSypk/IMG-20250612-WA0106.jpg" class="thumb" data-price="₦18,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Casual Zip Shirt</h3>
+  <p class="price">18,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/Y9N7hKRJ/IMG-20250612-WA0112.jpg" data-price="₦17,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/Y9N7hKRJ/IMG-20250612-WA0112.jpg" class="thumb active" data-price="₦17,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/PJtjD3FN/IMG-20250612-WA0111.jpg" class="thumb" data-price="₦17,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Shirt</h3>
+  <p class="price">17,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/wxVHzz7N/IMG-20250612-WA0114.jpg" data-price="₦12,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/wxVHzz7N/IMG-20250612-WA0114.jpg" class="thumb active" data-price="₦13,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/VLkwLhCV/IMG-20250612-WA0116.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/qvtd2CQc/IMG-20250612-WA0117.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/85GQ8XGw/IMG-20250612-WA0121.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Roundneck</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/sx0N2wkk/IMG-20250612-WA0134.jpg" data-price="₦17,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/sx0N2wkk/IMG-20250612-WA0134.jpg" class="thumb active" data-price="₦17,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Trouser</h3>
+  <p class="price">17,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/yYQWK3HH/1a515f3e-5185-43df-a081-46cee1dbac9b.jpg" data-price="₦15,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/yYQWK3HH/1a515f3e-5185-43df-a081-46cee1dbac9b.jpg" class="thumb active" data-price="₦15,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/FHYzHFrJ/d1714ff4-8b7e-4edb-a31a-79ea7ef32e48.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/nccMNYN2/Made-from-recycled-fabric-and-designed-for.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Short</h3>
+  <p class="price">15,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/hGk4X0B7/IMG-20250612-WA0099.jpg" data-price="₦17,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/hGk4X0B7/IMG-20250612-WA0099.jpg" class="thumb active" data-price="₦17,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/sX5j7ZjH/IMG-20250612-WA0102.jpg" class="thumb" data-price="₦13,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/43TSL8p5/Whats-App-Image-2025-06-12-at-17-36-54-42e5feb8.jpg" class="thumb" data-price="₦17,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/25FXP4wf/Whats-App-Image-2025-06-12-at-17-38-33-70e53794.jpg" class="thumb" data-price="₦17,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Jeans</h3>
+  <p class="price">17,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/xdCNgmB4/Slim-Fit-Casual-Men-s-Suit-Fabric-50-Wool.jpg" data-price="₦40,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/xdCNgmB4/Slim-Fit-Casual-Men-s-Suit-Fabric-50-Wool.jpg" class="thumb active" data-price="₦40,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/sg3hQqmy/Black-nigerian-man-on-formal-business-core-black.jpg" class="thumb" data-price="₦35,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/8C0JY5SP/Explore-the-latest-men-high-end-fashion-outfits.jpg" class="thumb" data-price="₦33,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Suit</h3>
+  <p class="price">40,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/T3QWr0Nb/1pc-Men-s-Spring-Summer-Quick-Dry-Casual-Shirt.jpg" data-price="₦12,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/T3QWr0Nb/1pc-Men-s-Spring-Summer-Quick-Dry-Casual-Shirt.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/DZSsfGgX/Orca-Jump-Chemise-Longue-Boutons-pour-Homme.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/rF14pMSQ/b88d0e96-8e19-4192-8c46-63a164dfd784.jpg" class="thumb" data-price="₦11,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Long Sleeve</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+   </div>
+      </div>
+
+      <div id="women" class="category-content hidden">
+        <h2>Women's Collection</h2>
+        <div class="product-grid">
+          <!-- Copy similar product card structure here -->
+          <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/HsnGCyGG/IMG-20250612-WA0124.jpg" data-price="₦8,500" alt="Selected View">
+
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/HsnGCyGG/IMG-20250612-WA0124.jpg" class="thumb active" data-price="₦8,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/85GQ8XGw/IMG-20250612-WA0121.jpg" data-price="₦8,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/9XJ3SBnt/IMG-20250612-WA0125.jpg" class="thumb" data-price="₦8,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/25pgv91m/IMG-20250612-WA0126.jpg" class="thumb" data-price="₦8,500" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">ZARA Roundneck</h3>
+  <p class="price">8,500cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+     <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/zXcsDG5y/IMG-20250612-WA0128.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/zXcsDG5y/IMG-20250612-WA0128.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/4xHrYRNB/IMG-20250612-WA0129.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/R0cyT1tt/IMG-20250612-WA0130.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Gown</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+      <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/Y9MVD4Ns/IMG-20250612-WA0131.jpg" data-price="₦23,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/Y9MVD4Ns/IMG-20250612-WA0131.jpg" class="thumb active" data-price="₦23,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Up & Down</h3>
+  <p class="price">23,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+      <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/5N8RzLsB/fac7085f-a5c5-49ff-9efd-9891452f6b46.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/5N8RzLsB/fac7085f-a5c5-49ff-9efd-9891452f6b46.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/SxqtfRPw/4a3bfb98-841f-4cab-96e0-881625d1375a.jpg" class="thumb" data-price="₦8,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/prF1qFRt/Andria-s-World-on-Instagram-Green-Lace.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Gown</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+      <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/pT76fZNZ/follow-for-more.jpg" data-price="₦12,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/pT76fZNZ/follow-for-more.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/BZrztMBZ/Xpluswear.jpg" class="thumb" data-price="₦11,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/kM6Znk8h/gown-bubu.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Classic Gown</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+     <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/TwrtbX9R/Origin-CN-Origin-Pattern-Type-Solid-Obscene.jpg" data-price="₦4,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/TwrtbX9R/Origin-CN-Origin-Pattern-Type-Solid-Obscene.jpg" class="thumb active" data-price="₦4,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/44Q8NsyP/a6207081-4446-413b-80f9-a0464771b736.jpg" class="thumb" data-price="₦3,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/MH5tsbNN/image.jpg" class="thumb" data-price="₦5,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Inner</h3>
+  <p class="price">4,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+      <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/8cNtBnKL/7d5b5401-2ed5-4790-8133-2b0784a162f9.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/8cNtBnKL/7d5b5401-2ed5-4790-8133-2b0784a162f9.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/q76bkK66/4108d208-5e22-462b-b2d3-de44fcb3bf74.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/0QgtrN7W/17d081e2-77e4-4c23-8730-17ac64c2eeea.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Vintage Up & Down</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+     <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/MTCXhC2j/2023a14b-3b15-4edc-b542-5bed6a68a0ec.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/MTCXhC2j/2023a14b-3b15-4edc-b542-5bed6a68a0ec.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/d0Sh9756/Plus-Size-Women-s-Casual-Striped-Pattern-Round.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/tT5mfjVB/African-print-summer-two-piece-shirt-and-trouser.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name"> Casual Shirt & Trouser</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+     <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/mgjztpM0/b1496dc8-c0d4-4497-9e6a-ebc6dfb85291.jpg" data-price="₦20,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/mgjztpM0/b1496dc8-c0d4-4497-9e6a-ebc6dfb85291.jpg" class="thumb active" data-price="₦20,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/fbb3X7fk/Business-casual-is-a-dress-code-typically-observed.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/wvy746Pp/a64b748e-1752-4547-89b1-ead2dd19c9d1.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Corporate Wear</h3>
+  <p class="price">20,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+
+   </div>
+      </div>
+
+
+       <div id="unisex" class="category-content hidden">
+        <h2>Unisex's Wear</h2>
+        <div class="product-grid">
+          <!-- Copy similar product card structure here -->
+
+    <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/Jz8YgYz2/Multicolor-Casual-Collar-Long-Sleeve-Knitted.jpg" data-price="₦12,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/Jz8YgYz2/Multicolor-Casual-Collar-Long-Sleeve-Knitted.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/sgJHRPBD/d765f058-07f9-413c-a7e6-c92934123283.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/fTmg8QDd/2b8cae9c-7c23-43a0-aeca-5a7a57c30484.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Casual Sweater</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+    
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/1RLj03hP/9e416503-5fe1-4430-9165-51eb9cdc95b8.jpg" data-price="₦20,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/1RLj03hP/9e416503-5fe1-4430-9165-51eb9cdc95b8.jpg" class="thumb active" data-price="₦20,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/V6hj8vBN/b88596fc-0b21-477d-a3a1-ef57f93ee33e.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/7hTSY4mn/Older-Boys-Casual-College-Style-Solid-Color-Hoodie.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Casual Up & Down</h3>
+  <p class="price">20,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/8CzB951v/Light-Wash-Casual-Long-Sleeve-Denim-Plain-Other.jpg" data-price="₦16,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/8CzB951v/Light-Wash-Casual-Long-Sleeve-Denim-Plain-Other.jpg" class="thumb active" data-price="₦16,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/9QVBPbKJ/c8e5f223-ec4a-474a-9ae7-c80f4b667792.jpg" class="thumb" data-price="₦18,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/dtGBTpHh/Autumn-And-Winter-Europe-And-America-Skull-3-D.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Demin Jacket</h3>
+  <p class="price">16,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/wjK5b10x/image.jpg" data-price="₦7,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/wjK5b10x/image.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/CxjCywQG/Manfinity-Hypemode-Loose-Fit-Men-s-Varsity-Jacket.jpg" class="thumb" data-price="₦13,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/W4TGTxBQ/04c114ef-1ba9-4663-8a8e-7d9c729baa87.jpg" class="thumb" data-price="₦12,500" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Hoodie</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/qB5xybK3/10f837ea-f3e0-42df-af2f-08d856c81253.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/qB5xybK3/10f837ea-f3e0-42df-af2f-08d856c81253.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/1X20SXSH/d02b9c36-7daa-4dae-9149-1d68d9c5d8a5.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/tJYd8PKJ/0fb8e3ee-37b9-4a6b-8f23-2299e3653ba1.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Cargo Pant</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/8P2pJ6bS/image.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/8P2pJ6bS/image.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/W4jsScKY/image.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/T3nRr3kW/T.jpg" class="thumb" data-price="₦8,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Shirt</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/hPz4trTs/Crochet-Shirt-100-Cotton-Elegant-Shirt-Knitted.jpg" data-price="₦,9000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/hPz4trTs/Crochet-Shirt-100-Cotton-Elegant-Shirt-Knitted.jpg" class="thumb active" data-price="₦9,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/1X4m60T9/Merladesigns-Unisex-Shirt-Summer-Shirt-Crochet.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/GtNcj8wv/Unisex-crochet-shirt-Shop-on-IG-arinade.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/tRmCbfZ7/b30db628-6343-402c-b46e-49e637fe66e0.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Crochet Shirt</h3>
+  <p class="price">9,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/FzcL3QwF/Product-information-Style-Basic-Pants-type-loose.jpg" data-price="₦8,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/FzcL3QwF/Product-information-Style-Basic-Pants-type-loose.jpg" class="thumb active" data-price="₦8,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/sfZStp1F/Cross-Wear-offers-high-quality-custom-made-casual.jpg" class="thumb" data-price="₦8,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/65JRwyG8/Manfinity-Sporsity-Men-s-Color-Block-Woven-Belt.jpg" class="thumb" data-price="₦7,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Short</h3>
+  <p class="price">8,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+      </div>
+    </div>
+
+      <div id="accessories" class="category-content hidden">
+        <h2>Accessories</h2>
+        <div class="product-grid">
+          <!-- Copy similar product card structure here -->
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/C5W9rbvH/866bf4a6-148a-4f10-b020-db56bed88f10.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/C5W9rbvH/866bf4a6-148a-4f10-b020-db56bed88f10.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/cCKVcFcL/92ee1fa5-f319-49c2-b809-24e96d696af2.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/jd7pwk58/Find-Woman-Bag-Female-Hand-Tote-Bag-Shoulder-Bag.jpg" class="thumb" data-price="₦11,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Bag</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/YCtW9M3w/IMG-20250612-WA0067.jpg" data-price="₦8,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/YCtW9M3w/IMG-20250612-WA0067.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/N0SF1c1F/IMG-20250612-WA0084.jpg" class="thumb" data-price="₦7,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/qqd75xDd/IMG-20250612-WA0086.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/tT6TkM55/IMG-20250612-WA0085.jpg" class="thumb" data-price="₦9,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Perfume</h3>
+  <p class="price">8,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+<div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/CxKxX17d/IMG-20250612-WA0089.jpg" data-price="₦12,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/CxKxX17d/IMG-20250612-WA0089.jpg" class="thumb active" data-price="₦12,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Unisex Crocs</h3>
+  <p class="price">12,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+      
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/wjhYPbYt/Article-code-TB1103617131-Color-WHEAT.jpg" data-price="₦30,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/wjhYPbYt/Article-code-TB1103617131-Color-WHEAT.jpg" class="thumb active" data-price="₦30,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/HkGC61RD/bb149921-244d-48a4-ae1b-ccb4308ab3bf.jpg" class="thumb" data-price="₦30,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/Wzd1kRYW/Timberland-shoes-available-in-display-colors-and.jpg" class="thumb" data-price="₦35,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Timberland</h3>
+  <p class="price">30,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/2yMfps5W/Hommes-de-luxe-affaires-Oxford-cuir-concepteur.jpg" data-price="₦23,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/2yMfps5W/Hommes-de-luxe-affaires-Oxford-cuir-concepteur.jpg" class="thumb active" data-price="₦23,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/3NdHc837/Cat-gorie-Mocassins-Slip-Ons-Mati-re.jpg" class="thumb" data-price="₦25,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/9Xn2q7Bf/AVETOS-Leather-Shoes-Casual-Formal-Office.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Corporate Shoe</h3>
+  <p class="price">23,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/1t7k6kwd/5da9aa8b-9adc-4eb0-b631-3c5ed14f40c7.jpg" data-price="₦30,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/1t7k6kwd/5da9aa8b-9adc-4eb0-b631-3c5ed14f40c7.jpg" class="thumb active" data-price="₦30,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/TwP8KdLm/1-PU.jpg" class="thumb" data-price="₦35,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/VNgQsr6m/Montres-Quartz-pour-hommes-marque-de-luxe.jpg" class="thumb" data-price="₦28,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Men Wristwatch</h3>
+  <p class="price">30,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/8znzSSX4/IMG-20250612-WA0090.jpg" data-price="₦27,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/8znzSSX4/IMG-20250612-WA0090.jpg" class="thumb active" data-price="₦27,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/4NP3Wtzr/IMG-20250612-WA0091.jpg" class="thumb" data-price="₦27,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/CKBLMQWg/IMG-20250612-WA0092.jpg" class="thumb" data-price="₦27,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/C5Nw6Tfj/IMG-20250612-WA0093.jpg" class="thumb" data-price="₦27,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Boxed Slide</h3>
+  <p class="price">27,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/qRmTwhVj/bb528f25-10dd-45b0-9dcb-16ce58043e86.jpg" data-price="₦4,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/qRmTwhVj/bb528f25-10dd-45b0-9dcb-16ce58043e86.jpg" class="thumb active" data-price="₦4,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/6QXtpxfL/AVISO-culos-da-moda-N-o-deve-ser-usado-ao-ar.jpg" class="thumb" data-price="₦7,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/V6swX9TJ/Men-Square-Metal-Frame-Fashion-Glasses.jpg" class="thumb" data-price="₦6,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Fashion Glasses</h3>
+  <p class="price">4,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/dQHsmXJw/New-Era-NY-Yankees-59-FIFTY-Fitted-Hat-New-With.jpg" data-price="₦6,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/dQHsmXJw/New-Era-NY-Yankees-59-FIFTY-Fitted-Hat-New-With.jpg" class="thumb active" data-price="₦6,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/SNnyZrK8/Let-everyone-know-which-baseball-squad-is-your.jpg" class="thumb" data-price="₦6,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/CL9w9qZ2/855de077-afff-4c74-9f21-ae44c3160c06.jpg" class="thumb" data-price="₦5,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/7Z7q4Z0Z/Free-Returns-Free-Shipping-Men-Two-Tone.jpg" class="thumb" data-price="₦3,500" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Face Cap</h3>
+  <p class="price">6,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/3RJR30XH/O-Cinto-T-tico-Militar-com-Fivela-de-Engate-R-pido.jpg" data-price="₦5,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/3RJR30XH/O-Cinto-T-tico-Militar-com-Fivela-de-Engate-R-pido.jpg" class="thumb active" data-price="₦5,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/HLtnG972/Timeless-Style-and-Durability-Complete-your-look.jpg" class="thumb" data-price="₦6,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/gJS0jcsL/6d54bbea-2268-4d01-a977-443c0b215ae9.jpg" class="thumb" data-price="₦4,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Belt</h3>
+  <p class="price">5,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/3rbpnsYX/IMG-20250612-WA0054.jpg" data-price="₦10,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/3rbpnsYX/IMG-20250612-WA0054.jpg" class="thumb active" data-price="₦10,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/yxWR7PX3/IMG-20250612-WA0055.jpg" class="thumb" data-price="₦8,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/W1VMkMsC/IMG-20250612-WA0057.jpg" class="thumb" data-price="₦10,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Necklace</h3>
+  <p class="price">10,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/QCCHJKCq/Gender-Women-What-s-in-the-box-Bracelet.jpg" data-price="₦13,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/QCCHJKCq/Gender-Women-What-s-in-the-box-Bracelet.jpg" class="thumb active" data-price="₦13,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/26zq3KfM/Gender-Women-What-s-in-the-box-1-x-Gift-Box-1-x.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/k5N6JdLW/Descri-o-do-produto-em-ingl-s-ap-s-portugu-s.jpg" class="thumb" data-price="₦15,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/3RnkGF8R/2025-or-dames-montres-robe-Montre-femmes-cristal.jpg" class="thumb" data-price="₦12,500" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Women Wristwatch</h3>
+  <p class="price">13,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/fWq3TCqq/032b2e05-b8d9-4736-9590-3a6ef354012b.jpg" data-price="₦2,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/fWq3TCqq/032b2e05-b8d9-4736-9590-3a6ef354012b.jpg" class="thumb active" data-price="₦2,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/1Xd4CRN1/Butterfly-Bracelet-Woman-Layered-Girl-Bracelets.jpg" class="thumb" data-price="₦3,500" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/65DyC3Xd/image.jpg" class="thumb" data-price="₦3,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">Bracelet</h3>
+  <p class="price">2,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+
+  <div class="product-card">
+  <div class="image-gallery">
+    <img class="display-image" src="https://i.postimg.cc/cLntz3m9/d9e23f37-46a9-4b28-a85a-fd1b8b62e1e8.jpg" data-price="₦15,000" alt="Selected View">
+    <div class="thumbnail-row">
+      <img src="https://i.postimg.cc/cLntz3m9/d9e23f37-46a9-4b28-a85a-fd1b8b62e1e8.jpg" class="thumb active" data-price="₦15,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/HsjyQR7C/494c83e4-936e-4908-9aa1-85ddf0a66ef1.jpg" class="thumb" data-price="₦12,000" onclick="changeImage(this)">
+      <img src="https://i.postimg.cc/tgGnGgvX/1-szt-Mi-kki-silikonowy-pasek-do-zegarka.jpg" class="thumb" data-price="₦20,000" onclick="changeImage(this)">
+       <img src="https://i.postimg.cc/X7hyxLwB/ef16d700-8e57-42f2-92b2-769ef1057e09.jpg" class="thumb" data-price="₦30,000" onclick="changeImage(this)">
+    </div>
+  </div>
+  <h3 class="product-name">SmartWatch</h3>
+  <p class="price">15,000cfa</p>
+  <button class="product-btn whatsapp-btn" onclick="addToCartAndRedirect(this)">
+    <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+    Order on WhatsApp
+  </button>
+</div>
+      </div>
+    </div>
+  </section>
+
+ <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script src="shop.js"></script>
+<!-- Add this script just before the closing </body> tag to update all WhatsApp buttons -->
+<script>
+  // Replace all WhatsApp order buttons to use the new WhatsApp link
+  document.addEventListener('DOMContentLoaded', function() {
+    const whatsappButtons = document.querySelectorAll('.whatsapp-btn');
+    whatsappButtons.forEach(btn => {
+      btn.onclick = function() {
+        window.open('https://wa.me/message/VM3TC7XOS6RZC1', '_blank');
+      };
+      // Ensure the WhatsApp icon and text are present
+      btn.innerHTML = `
+        <img src="https://img.icons8.com/color/20/000000/whatsapp--v1.png" alt="WhatsApp Icon">
+        Order on WhatsApp
+      `;
+    });
+  });
+</script>
+</body>
+</html>

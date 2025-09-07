@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stercy Closet Contact</title>
+  <link rel="stylesheet" href="/stacy closet/contact.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="header-container">
+      <div class="logo">STERCY CLOSET</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="/stacy closet/index.html">Home</a>
+        <a href="/stacy closet/shop.html" class="active">Shop</a>
+        <a href="/stacy closet/cart.html">Cart</a>
+        <a href="/stacy closet/about.html">About</a>
+        <a href="/stacy closet/contact.html">Contact</a>
+      </nav>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="contact-hero">
+    <h1>Get in Touch</h1>
+    <p>We’d love to hear from you. Fill out the form or reach us directly.</p>
+  </section>
+
+  <section class="contact-container">
+    <div class="contact-info">
+      <h2>Contact Information</h2>
+      <p><strong>Phone:</strong> +237 670475407</p>
+      <p><strong>Email:</strong> Stercyyisa1@gmail.com</p>
+      <p><strong>Address:</strong> Dla, Cameroon</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <h2>Send a Message</h2>
+      <div class="form-group">
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Your Message *</label>
+        <textarea id="message" rows="6" required></textarea>
+      </div>
+      <button type="submit">Submit Message</button>
+      <p id="formSuccess" class="success-msg" style="display:none;">Thank you! We'll get back to you soon.</p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Stercy Closet. All rights reserved.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
